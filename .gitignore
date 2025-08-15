@@ -25,3 +25,12 @@ mk.txt
 tmp/*
 .air.toml
 .vercel
+/.env
+/files.db
+/tgState.zip
+
+__debug_bin.exe*
+
+node_modules/
+
+.env

@@ -1,5 +1,6 @@
 tgState
-==
+
+[preview.webm](https://github.com/user-attachments/assets/58c398d6-bfa0-4879-b9fe-407ca4050c68)
 
 [English](https://github.com/csznet/tgState/blob/main/README_en.md) 
 
@@ -22,8 +23,12 @@ https://tgstate.vercel.app
 搭建在vercel，资源限制，大于5MB的文件不支持
 
 演示图片：
+<details>
+<summary>NSFW</summary>
 
 ![tgState](https://tgstate.vercel.app/d/BQACAgUAAx0EcyK3ugACByxlOR-Nfl4esavoO4zdaYIP_k1KYQACDAsAAkf4yFVpf_awaEkS8jAE)  
+</details>
+
 
 # 参数说明
 
